@@ -2,12 +2,6 @@
 
 A full-stack **MERN** (MongoDB, Express, React, Node.js) job application tracking system built to help job seekers and internship applicants manage applications, track interview progress, and analyze search metrics in one place.
 
-![Stack](https://img.shields.io/badge/Stack-MERN-2563eb)
-![Express](https://img.shields.io/badge/Express-5.x-0f172a)
-![React](https://img.shields.io/badge/React-19%20%2B%20Vite-0ea5e9)
-![Tests](https://img.shields.io/badge/Tests-13%20passing-10b981)
-
----
 
 ## 1. Project Description & Features
 
@@ -162,8 +156,6 @@ npm run build   # Builds production bundle into client/dist
 ---
 
 ## 4. Screenshots & Demonstration
-
-*(Add screenshots or a short Loom/screen-recording link here before final submission.)*
 
 - **Dashboard (Light Mode):** `docs/screenshots/dashboard-light.png`
 - **Dashboard (Dark Mode) & Analytics:** `docs/screenshots/dashboard-dark.png`
