@@ -158,9 +158,17 @@ npm run build   # Builds production bundle into client/dist
 ## 4. Screenshots & Demonstration
 
 - **Dashboard (Light Mode):** `docs/screenshots/dashboard-light.png`
+- <img width="1257" height="818" alt="dashboard-light" src="https://github.com/user-attachments/assets/0bdde573-198a-4543-85d8-68914d399b29" />
+
 - **Dashboard (Dark Mode) & Analytics:** `docs/screenshots/dashboard-dark.png`
+- <img width="1911" height="958" alt="dashboard-dark" src="https://github.com/user-attachments/assets/0c23c0af-2823-4d00-9bda-da1e2b75bb49" />
+
 - **Add / Edit Application Modal:** `docs/screenshots/add-modal.png`
+- <img width="1917" height="962" alt="add-modal" src="https://github.com/user-attachments/assets/78a0342c-8c23-4af9-b228-f6752e4426cb" />
+
 - **Application Details Modal:** `docs/screenshots/detail-modal.png`
+- <img width="1917" height="957" alt="detail-modal" src="https://github.com/user-attachments/assets/5df1fea5-f231-462d-9e87-234896aaa2d8" />
+
 
 
 ## 5. Testing & Known Limitations
