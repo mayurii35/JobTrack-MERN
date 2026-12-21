@@ -2,16 +2,44 @@ require('dotenv').config();
 const express = require('express');
 const cors = require('cors');
 const helmet = require('helmet');
-const connectDB = require('./src/config/mongo');
-const applicationRoutes = require('./src/routes/applicationRoutes');
-const errorHandler = require('./src/middleware/errorHandler');
-const notFound = require('./src/middleware/notFound');
+const connectDB = require('./config/mongo');
+const applicationRoutes = require('./routes/applicationRoutes');
+const errorHandler = require('./middleware/errorHandler');
+const notFound = require('./middleware/notFound');
 
 const app = express();
 
-app.use(express.json());
-app.use(cors());
 app.use(helmet());
+app.use(
+  cors({
+    origin: process.env.CLIENT_URL || 'http://localhost:5173',
+  })
+);
+app.use(express.json());
+
+// API overview
+app.get('/', (req, res) => {
+  res.json({
+    name: 'JobTrack-MERN API',
+    version: '1.0.0',
+    status: 'ok',
+    endpoints: {
+      health: 'GET /api/health',
+      list: 'GET /api/applications?search=&status=&sort=&page=&limit=',
+      stats: 'GET /api/applications/stats/summary',
+      getById: 'GET /api/applications/:id',
+      create: 'POST /api/applications',
+      update: 'PUT /api/applications/:id',
+      updateStatus: 'PATCH /api/applications/:id/status',
+      remove: 'DELETE /api/applications/:id'
+    }
+  });
+});
+
+// Health check
+app.get('/api/health', (req, res) => {
+  res.json({ status: 'ok', timestamp: new Date().toISOString() });
+});
 
 // Routes
 app.use('/api/applications', applicationRoutes);
@@ -34,6 +62,8 @@ const start = async () => {
   }
 };
 
-start();
+if (require.main === module) {
+  start();
+}
 
 module.exports = app;
